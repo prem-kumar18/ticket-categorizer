@@ -1,0 +1,24 @@
+Subject,Body,Category
+Payment failed,My payment was deducted but the order was not confirmed,Billing
+Refund request,I want a refund for my cancelled order,Billing
+Invoice missing,I have not received my invoice,Billing
+Payment deducted twice,Money was deducted two times from my account,Billing
+Billing issue,Incorrect amount was charged to my account,Billing
+
+Website down,The company website is not loading,Technical
+Login problem,I cannot login to my account,Technical
+Application crash,The application closes immediately after opening,Technical
+VPN issue,Unable to connect to VPN,Technical
+Printer not working,The office printer is not responding,Technical
+
+Leave request,I would like to apply for leave tomorrow,HR
+Salary issue,My salary has not been credited this month,HR
+HR policy,Please send me the company HR policy,HR
+Update bank account,I want to change my salary bank account,HR
+Tax document,I need my tax deduction certificate,HR
+
+Office parking,Where can I park my vehicle?,General
+Working hours,What are the office working hours?,General
+Holiday list,Please share the holiday calendar,General
+General enquiry,I have a question regarding your services,General
+Meeting room,How can I book a meeting room?,General
